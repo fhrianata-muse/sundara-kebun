@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sundara Kebun — Gardening Game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #5d7a44; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 1280px; height: 480px; max-width: 100%; cursor: pointer;
+    image-rendering: auto; background: #7fae62; }
+  #help { color: #f7ead0; font: 13px Verdana, sans-serif; text-align: center; padding: 6px 0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="480"></canvas>
+  <div id="help">Sundara Kebun — tanam, siram, panen selama 28 hari. Klik bed untuk beraksi · 1–6 benih · W siram · Spasi akhiri hari · R mulai lagi</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
